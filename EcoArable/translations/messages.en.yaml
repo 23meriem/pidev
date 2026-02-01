@@ -1,0 +1,85 @@
+# translations/messages.en.yaml
+
+app:
+    title: 'EcoArable'
+    description: 'Your source for fresh and ecological agricultural products.'
+
+navbar:
+    home: Home
+    materials_list: Materials List
+    complaint: Complaint
+    cart: Cart
+    agriculture_learning: Agriculture Learning
+    products_list: Products List
+    signup: Sign Up
+    login: Log In
+
+hero:
+    title: 'Welcome to EcoArable'
+    subtitle: 'Simplify your agricultural work with our rental equipment. Discover a wide range of modern agricultural equipment available for rent. Make your harvesting easier and optimize your yields with high-performance tools tailored to your needs.'
+    button: 'Shop now'
+
+categories:
+    title: 'Categories'
+    item1: 'Vegetable Baskets'
+    item2: 'Fruit Trees'
+    item3: 'Plants and Seedlings'
+    item4: 'Processed Products'
+
+footer:
+    about_us: 'About Us'
+    contact_us: 'Contact Us'
+    terms: 'Terms of Use'
+    privacy: 'Privacy Policy'
+
+services:
+    rental:
+        title: 'Agricultural Equipment Rental'
+        description: 'Access a wide range of equipment for all your agricultural work. Book in a few clicks, according to your needs and your budget.'
+        button: 'See equipment'
+    products:
+        title: 'Agricultural Products for Sale'
+        description: 'Find quality seeds, fertilizers and cereals. Order directly from your space, in complete security.'
+        button: 'Discover products'
+    tutorials:
+        title: 'Tutorials & Advice'
+        description: 'Videos and articles to train you in good agricultural practices. Equipment maintenance, crop management, safety and more.'
+        button: 'See tutorials'
+
+trust:
+    title: 'Why Trust Us?'
+    subtitle: 'We offer a complete and reliable solution for farmers: rental, purchase, and support. Enjoy a fast, secure service designed to make your work easier.'
+    item1:
+        title: 'Reliable equipment'
+        description: 'Our equipment is checked, efficient, and ready to use for all your work.'
+    item2:
+        title: 'Fast service'
+        description: 'Book or order in just a few clicks, with fast and efficient processing.'
+    item3:
+        title: 'Guaranteed security'
+        description: 'Your transactions and data are protected by secure systems.'
+    item4:
+        title: 'Dedicated customer support'
+        description: 'Our team supports you at every step, with advice and personalized follow-up.'
+
+community:
+    title: 'Join our agricultural community today!'
+    subtitle: 'Create an account to publish your ads, reserve equipment, and buy your products. It''s fast, free, and designed to meet the needs of farmers like you.'
+    button: 'SIGN UP NOW'
+
+mission:
+    title: 'Our Mission'
+    text: 'Our mission is to modernize agriculture by facilitating access to essential equipment and products. We connect farmers with reliable, affordable, and tailored solutions. Thanks to our platform, renting equipment or buying products becomes simple, fast, and secure. We believe in a more connected, productive, and sustainable agriculture. Every tool, every product, every tutorial is designed to support fieldwork on a daily basis.'
+    accessibility:
+        title: 'Accessibility for all'
+        text: 'Our services are designed for small and large farms, everywhere in Tunisia.'
+    sustainability:
+        title: 'Sustainable Innovation'
+        text: 'We encourage modern, efficient, and environmentally friendly agricultural practices.'
+
+home:
+    statistics:
+        farmers: 'Registered Farmers'
+        clients: 'Satisfied Clients'
+        assistants: 'Assistants'
+        tutorials: 'Tutorials'

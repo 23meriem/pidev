@@ -1,0 +1,83 @@
+# translations/messages.fr.yaml
+
+app:
+    title: 'EcoArable'
+    description: 'Votre source pour des produits agricoles frais et écologiques.'
+
+navbar:
+    home: Accueil
+    materials_list: Liste de matériels
+    complaint: Réclamation
+    cart: Panier
+    agriculture_learning: Apprentissage agricole
+    products_list: Liste de produits
+    signup: S'inscrire
+    login: Se connecter
+
+hero:
+    title: 'Bienvenue chez EcoArable'
+    subtitle: 'Simplifiez vos travaux agricoles grâce à notre matériel de location. Découvrez une large gamme d’équipements agricoles modernes disponibles à la location. Facilitez vos récoltes et optimisez vos rendements avec des outils performants et adaptés à vos besoins.'
+    button: 'Achetez maintenant'
+
+categories:
+    title: 'Catégories'
+    item1: 'Paniers de légumes'
+    item2: 'Arbres fruitiers'
+    item3: 'Plantes et semis'
+    item4: 'Produits transformés'
+
+footer:
+    about_us: 'À propos de nous'
+    contact_us: 'Contactez-nous'
+    terms: 'Conditions d''utilisation'
+    privacy: 'Politique de confidentialité'
+
+services:
+    rental:
+        title: 'Location de matériel agricole'
+        description: 'Accédez à une large gamme d''équipements pour tous vos travaux agricoles. Réservez en quelques clics, selon vos besoins et votre budget.'
+        button: 'Voir les équipements'
+    products:
+        title: 'Produits agricoles à vendre'
+        description: 'Trouvez des semences, engrais et céréales de qualité. Commandez directement depuis votre espace, en toute sécurité.'
+        button: 'Découvrir les produits'
+    tutorials:
+        title: 'Tutoriels & conseils'
+        description: 'Des vidéos et articles pour vous former aux bonnes pratiques agricoles. Entretien du matériel, gestion des cultures, sécurité et plus encore.'
+        button: 'Voir les tutoriels'
+
+trust:
+    title: 'Pourquoi Nous Faire Confiance ?'
+    subtitle: 'Nous offrons une solution complète et fiable pour les agriculteurs : location, achat et accompagnement. Profitez d''un service rapide, sécurisé et pensé pour vous faciliter le travail.'
+    item1:
+        title: 'Matériel fiable'
+        description: 'Nos équipements sont contrôlés, performants et prêts à l''emploi pour tous vos travaux.'
+    item2:
+        title: 'Service rapide'
+        description: 'Réservez ou commandez en quelques clics, avec un traitement rapide et efficace.'
+    item3:
+        title: 'Sécurité garantie'
+        description: 'Vos transactions et vos données sont protégées par des systèmes sécurisés.'
+    item4:
+        title: 'Support client dédié'
+        description: 'Notre équipe vous accompagne à chaque étape, avec des conseils et un suivi personnalisé.'
+
+community:
+    title: 'Rejoignez notre communauté agricole dès aujourd''hui !'
+    subtitle: 'Créez un compte pour publier vos annonces, réserver du matériel et acheter vos produits. C''est rapide, gratuit, et conçu pour répondre aux besoins des agriculteurs comme vous.'
+    button: 'S''INSCRIRE MAINTENANT'
+
+mission:
+    title: 'Notre Mission'
+    text: 'Notre mission est de moderniser l''agriculture en facilitant l''accès aux équipements et produits essentiels. Nous mettons en relation les agriculteurs avec des solutions fiables, abordables et adaptées à leurs besoins. Grâce à notre plateforme, louer du matériel ou acheter des produits devient simple, rapide et sécurisé. Nous croyons en une agriculture plus connectée, plus productive et plus durable. Chaque outil, chaque produit, chaque tutoriel est pensé pour soutenir le travail du terrain au quotidien.'
+    accessibility:
+        title: 'Accessibilité pour tous'
+        text: 'Nos services sont pensés pour les petits comme les grands exploitants, partout en Tunisie.'
+    sustainability:
+        title: 'Innovation durable'
+        text: 'Nous encourageons des pratiques agricoles modernes, efficaces et respectueuses de l''environnement.'
+    statistiques:
+        agriculteurs: 'Agriculteurs inscrits'
+        clients: 'Clients satisfaits'
+        assistants: 'Assistants'
+        tutoriels: 'Tutoriels'
